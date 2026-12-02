@@ -28,8 +28,8 @@ type BtnProps = {
 export function Button({ href, children, variant = "solid", whats, className = "" }: BtnProps) {
   const styles = {
     solid: "bg-olive-deep text-cream hover:bg-ink",
-    light: "bg-cream text-ink hover:bg-peach",
-    ghost: "border border-olive/40 text-ink hover:border-ink hover:bg-peach/60",
+    light: "bg-cream text-ink hover:bg-mist",
+    ghost: "border border-olive/40 text-ink hover:border-ink hover:bg-mist/60",
   }[variant];
   const ext = href.startsWith("http");
   return (
@@ -65,10 +65,10 @@ export function Eyebrow({ children, light }: { children: ReactNode; light?: bool
   return (
     <p
       className={`flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.26em] ${
-        light ? "text-peach" : "text-rose-deep"
+        light ? "text-mist" : "text-moss"
       }`}
     >
-      <span className={`h-px w-8 ${light ? "bg-peach/60" : "bg-rose"}`} />
+      <span className={`h-px w-8 ${light ? "bg-mist/60" : "bg-sage-dark"}`} />
       {children}
     </p>
   );
@@ -78,7 +78,7 @@ export function Eyebrow({ children, light }: { children: ReactNode; light?: bool
 export function Dots({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-1.5 ${className}`} aria-hidden="true">
-      <span className="h-2.5 w-2.5 rounded-full bg-peach-deep" />
+      <span className="h-2.5 w-2.5 rounded-full bg-blush" />
       <span className="h-2.5 w-2.5 rounded-full bg-sage" />
       <span className="h-2.5 w-2.5 rounded-full bg-olive" />
     </span>
@@ -88,7 +88,7 @@ export function Dots({ className = "" }: { className?: string }) {
 /** Ramo de folhas desenhado por código, no espírito da árvore da marca */
 export function Sprig({
   className = "",
-  color = "var(--color-rose)",
+  color = "var(--color-sage-dark)",
   flip,
 }: {
   className?: string;

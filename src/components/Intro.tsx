@@ -23,7 +23,7 @@ export default function Intro() {
   if (!on) return null;
   return (
     <div
-      className={`intro-curtain fixed inset-0 z-[100] grid place-items-center bg-peach ${out ? "out" : ""}`}
+      className={`intro-curtain fixed inset-0 z-[100] grid place-items-center bg-sage-soft ${out ? "out" : ""}`}
       aria-hidden="true"
     >
       <div className="flex flex-col items-center text-center">
@@ -31,7 +31,7 @@ export default function Intro() {
         <p className="intro-name mt-6 font-display text-[2rem] font-medium tracking-wide sm:text-[2.4rem]">
           {clinic.name}
         </p>
-        <span className="intro-line mt-3 block h-px w-24 bg-rose" />
+        <span className="intro-line mt-3 block h-px w-24 bg-sage-dark" />
         <p className="intro-role mt-3 text-[0.7rem] font-medium uppercase tracking-[0.28em] text-olive">
           {clinic.role} · {clinic.crp}
         </p>

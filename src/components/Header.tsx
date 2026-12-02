@@ -26,8 +26,11 @@ export default function Header() {
             <span className="block whitespace-nowrap font-display text-[1.15rem] font-medium tracking-wide sm:text-[1.28rem]">
               {clinic.name}
             </span>
-            <span className="hidden whitespace-nowrap text-[0.62rem] font-medium uppercase tracking-[0.22em] text-olive sm:block">
-              {clinic.role} · {clinic.crp}
+            <span className="block whitespace-nowrap text-[0.6rem] font-medium uppercase tracking-[0.2em] text-olive sm:text-[0.62rem] sm:tracking-[0.22em]">
+              <span className="sm:hidden">{clinic.crp}</span>
+              <span className="hidden sm:inline">
+                {clinic.role} · {clinic.crp}
+              </span>
             </span>
           </span>
         </a>
@@ -37,7 +40,7 @@ export default function Header() {
             <a
               key={n.href}
               href={n.href}
-              className="relative text-[0.92rem] text-ink/80 transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-rose after:transition-all after:duration-300 hover:text-ink hover:after:w-full"
+              className="relative text-[0.92rem] text-ink/80 transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-sage-dark after:transition-all after:duration-300 hover:text-ink hover:after:w-full"
             >
               {n.label}
             </a>

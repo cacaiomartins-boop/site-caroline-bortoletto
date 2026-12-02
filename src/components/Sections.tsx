@@ -24,17 +24,17 @@ const stag = (i: number, step = 90) => ({ ["--d" as string]: `${i * step}ms` });
 /* ------------------------------------------------------------------ */
 export function Approach() {
   return (
-    <section id="abordagem" className="relative overflow-hidden bg-peach py-24 sm:py-32">
-      <Sprig className="pointer-events-none absolute -right-8 top-10 hidden h-[22rem] w-auto opacity-[0.14] md:block" />
+    <section id="abordagem" className="relative overflow-hidden bg-olive-deep py-24 text-cream sm:py-32">
+      <Sprig color="var(--color-mist)" className="pointer-events-none absolute -right-8 top-10 hidden h-[22rem] w-auto opacity-[0.12] md:block" />
       <div className={`${wrap} relative`}>
         <div className="reveal">
-          <Eyebrow>A abordagem</Eyebrow>
+          <Eyebrow light>A abordagem</Eyebrow>
         </div>
         <WordReveal
           text={pullQuote}
           className="mt-8 max-w-5xl font-display text-[clamp(1.9rem,4.4vw,3.7rem)] font-medium leading-[1.14] tracking-tight"
         />
-        <div className="reveal mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-olive" style={stag(1)}>
+        <div className="reveal mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-cream/75" style={stag(1)}>
           <Dots />
           <p className="max-w-xl text-[1.02rem] leading-relaxed">
             Uma psicoterapia que olha para o que você vive agora, para o sentido que dá às suas experiências e para o
@@ -69,7 +69,7 @@ export function Journey() {
           <ol className="divide-y divide-olive/20 border-y border-olive/20">
             {journey.map((j, i) => (
               <li key={j.title} className="reveal group grid gap-3 py-8 sm:grid-cols-[4.5rem_1fr] sm:gap-6" style={stag(i, 70)}>
-                <span className="font-display text-4xl font-normal italic text-rose transition-transform duration-500 group-hover:translate-x-1">
+                <span className="font-display text-4xl font-normal italic text-sage-dark transition-transform duration-500 group-hover:translate-x-1">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <div>
@@ -98,22 +98,19 @@ export function Themes() {
               <Eyebrow>Temas</Eyebrow>
             </div>
             <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-              Temas em que <em className="font-normal italic text-rose-deep">posso ajudar</em>
+              Temas em que <em className="font-normal italic text-moss">posso ajudar</em>
             </h2>
           </div>
-          <p className="reveal max-w-sm text-ink/75" style={stag(2)}>
-            Se o que você sente não está na lista, me chame mesmo assim. A gente começa pelo que você trouxer.
-          </p>
         </div>
 
         <ol className="mt-14 grid gap-x-14 border-t border-olive/20 md:grid-cols-2">
           {themes.map((t, i) => (
             <li
               key={t.title}
-              className="reveal group relative flex gap-5 border-b border-olive/20 py-7 transition-colors duration-500 hover:bg-peach/50 md:px-3"
+              className="reveal group relative flex gap-5 border-b border-olive/20 py-7 transition-colors duration-500 hover:bg-mist/50 md:px-3"
               style={stag(i % 2, 80)}
             >
-              <span className="w-8 shrink-0 pt-1 font-display text-xl italic text-rose">
+              <span className="w-8 shrink-0 pt-1 font-display text-xl italic text-sage-dark">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div>
@@ -181,8 +178,8 @@ export function About() {
     <section id="sobre" className="relative py-24 sm:py-32">
       <div className={`${wrap} grid items-center gap-14 grid-cols-[minmax(0,1fr)] lg:grid-cols-[0.85fr_1.15fr] lg:gap-24`}>
         <div className="reveal relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="absolute -bottom-5 -left-5 h-full w-full rounded-[2rem] bg-peach-deep/70" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-peach">
+          <div className="absolute -bottom-5 -left-5 h-full w-full rounded-[2rem] bg-mist-deep/70" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-mist">
             <img
               src="/img/caroline-2.webp"
               alt={`${clinic.name}, psicóloga`}
@@ -202,7 +199,7 @@ export function About() {
             <Eyebrow>Sobre mim</Eyebrow>
           </div>
           <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-            Oi, eu sou a <em className="font-normal italic text-rose-deep">{clinic.firstName}.</em>
+            Oi, eu sou a <em className="font-normal italic text-moss">{clinic.firstName}.</em>
           </h2>
           <div className="mt-7 space-y-5 text-[1.06rem] leading-relaxed text-ink/85">
             {aboutText.map((p, i) => (
@@ -236,21 +233,21 @@ export function About() {
 /* ------------------------------------------------------------------ */
 export function Care() {
   return (
-    <section id="atendimento" className="relative bg-peach py-24 sm:py-32">
+    <section id="atendimento" className="relative bg-sage-soft py-24 sm:py-32">
       <div className={wrap}>
         <div className="max-w-2xl">
           <div className="reveal">
             <Eyebrow>Atendimento</Eyebrow>
           </div>
           <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-            Onde você estiver, <em className="font-normal italic text-rose-deep">ou aqui em Sorocaba.</em>
+            Onde você estiver, <em className="font-normal italic text-moss">ou aqui em Sorocaba.</em>
           </h2>
         </div>
 
         <div className="mt-14 grid gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-2">
           <article className="reveal flex flex-col justify-between rounded-[2rem] bg-cream p-8 sm:p-10">
             <div>
-              <span className="grid h-12 w-12 place-items-center rounded-full bg-peach text-rose-deep">
+              <span className="grid h-12 w-12 place-items-center rounded-full bg-mist text-moss">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-6 w-6" aria-hidden="true">
                   <rect x="3" y="6" width="13" height="12" rx="2.5" />
                   <path d="m16 10.5 5-3v9l-5-3" strokeLinejoin="round" />
@@ -291,9 +288,9 @@ export function Care() {
 
         <p className="reveal mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.95rem] text-olive-deep" style={stag(2)}>
           <span>Atendimento particular</span>
-          <span className="hidden h-1 w-1 rounded-full bg-rose sm:block" />
+          <span className="hidden h-1 w-1 rounded-full bg-sage-dark sm:block" />
           <span>Pagamento por Pix ou transferência</span>
-          <span className="hidden h-1 w-1 rounded-full bg-rose sm:block" />
+          <span className="hidden h-1 w-1 rounded-full bg-sage-dark sm:block" />
           <span>Valores combinados pelo WhatsApp</span>
         </p>
       </div>
@@ -313,7 +310,7 @@ export function Steps() {
             <Eyebrow>Como começar</Eyebrow>
           </div>
           <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-            Três passos, <em className="font-normal italic text-rose-deep">sem pressa.</em>
+            Três passos, <em className="font-normal italic text-moss">sem pressa.</em>
           </h2>
         </div>
 
@@ -321,7 +318,7 @@ export function Steps() {
           <span className="pointer-events-none absolute left-[16%] right-[16%] top-7 hidden h-px bg-olive/25 md:block" />
           {steps.map((s, i) => (
             <li key={s.title} className="reveal relative text-center" style={stag(i, 120)}>
-              <span className="relative z-10 mx-auto grid h-14 w-14 place-items-center rounded-full border border-olive/30 bg-cream font-display text-2xl italic text-rose-deep">
+              <span className="relative z-10 mx-auto grid h-14 w-14 place-items-center rounded-full border border-olive/30 bg-cream font-display text-2xl italic text-moss">
                 {i + 1}
               </span>
               <h3 className="mt-6 font-display text-[1.65rem] font-medium">{s.title}</h3>
@@ -339,7 +336,7 @@ export function Steps() {
 /* ------------------------------------------------------------------ */
 export function Reviews() {
   return (
-    <section id="avaliacoes" className="relative bg-peach py-24 sm:py-32">
+    <section id="avaliacoes" className="relative bg-mist py-24 sm:py-32">
       <div className={wrap}>
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
@@ -347,7 +344,7 @@ export function Reviews() {
               <Eyebrow>Opiniões</Eyebrow>
             </div>
             <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-              Quem já passou <em className="font-normal italic text-rose-deep">por aqui</em>
+              Quem já passou <em className="font-normal italic text-moss">por aqui</em>
             </h2>
           </div>
           <a
@@ -357,7 +354,7 @@ export function Reviews() {
             className="reveal flex items-center gap-3 self-start rounded-full bg-cream px-5 py-3 text-[0.9rem] transition-colors hover:bg-white md:self-auto"
             style={stag(2)}
           >
-            <span className="tracking-[0.2em] text-rose" aria-hidden="true">
+            <span className="tracking-[0.2em] text-sage-dark" aria-hidden="true">
               ★★★★★
             </span>
             <span>Nota 5,0 no Doctoralia</span>
@@ -371,12 +368,12 @@ export function Reviews() {
               className="reveal break-inside-avoid rounded-[1.5rem] bg-cream p-7"
               style={stag(i % 3, 100)}
             >
-              <span className="font-display text-5xl leading-none text-rose" aria-hidden="true">
+              <span className="font-display text-5xl leading-none text-sage-dark" aria-hidden="true">
                 “
               </span>
               <blockquote className="-mt-2 text-[0.98rem] leading-relaxed text-ink/85">{r.text}</blockquote>
               <figcaption className="mt-5 flex items-center gap-3 text-[0.85rem] text-olive">
-                <span className="grid h-8 w-8 place-items-center rounded-full bg-peach font-display text-base text-rose-deep">
+                <span className="grid h-8 w-8 place-items-center rounded-full bg-mist font-display text-base text-moss">
                   {r.who[0]}
                 </span>
                 {r.who}
@@ -402,7 +399,7 @@ export function Faq() {
             <Eyebrow>Dúvidas</Eyebrow>
           </div>
           <h2 className={`${h2} reveal mt-5`} style={stag(1)}>
-            Perguntas <em className="font-normal italic text-rose-deep">frequentes</em>
+            Perguntas <em className="font-normal italic text-moss">frequentes</em>
           </h2>
           <p className="reveal mt-6 max-w-sm text-ink/75" style={stag(2)}>
             Não achou a sua? Me escreva, vou responder com todo o cuidado.
@@ -436,8 +433,8 @@ export function Faq() {
 export function Contact() {
   return (
     <section id="contato" className="relative overflow-hidden bg-olive-deep py-24 text-cream sm:py-32">
-      <Sprig color="var(--color-peach)" className="sway pointer-events-none absolute -left-4 bottom-0 hidden h-[24rem] w-auto opacity-[0.12] md:block" />
-      <Sprig color="var(--color-peach)" flip className="sway pointer-events-none absolute -right-4 bottom-0 hidden h-[24rem] w-auto opacity-[0.12] md:block" />
+      <Sprig color="var(--color-mist)" className="sway pointer-events-none absolute -left-4 bottom-0 hidden h-[24rem] w-auto opacity-[0.12] md:block" />
+      <Sprig color="var(--color-mist)" flip className="sway pointer-events-none absolute -right-4 bottom-0 hidden h-[24rem] w-auto opacity-[0.12] md:block" />
       <div className={`${wrap} relative text-center`}>
         <div className="reveal flex justify-center">
           <Eyebrow light>Vamos conversar</Eyebrow>
@@ -446,7 +443,7 @@ export function Contact() {
           className="reveal mx-auto mt-6 max-w-3xl font-display text-[clamp(2.2rem,5vw,4.2rem)] font-medium leading-[1.05] tracking-tight"
           style={stag(1)}
         >
-          O primeiro passo pode ser <em className="font-normal italic text-peach">uma mensagem.</em>
+          O primeiro passo pode ser <em className="font-normal italic text-mist">uma mensagem.</em>
         </h2>
         <p className="reveal mx-auto mt-6 max-w-xl text-[1.05rem] text-cream/80" style={stag(2)}>
           Conte, do seu jeito, o que te trouxe até aqui. Eu respondo e combinamos o melhor dia, horário e formato.

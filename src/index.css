@@ -2,16 +2,17 @@
 
 @theme {
   /* Paleta enviada pela Caroline: creme, pêssego, sálvia e oliva + rosa da árvore */
-  --color-cream: #faefe8;
-  --color-peach: #f7e2d4;
-  --color-peach-deep: #efd2c0;
+  --color-cream: #f7f3ea;
+  --color-blush: #f7e2d4;
+  --color-mist: #e6e6d9;
+  --color-mist-deep: #d3d3c0;
   --color-sage: #aca894;
   --color-sage-soft: #d9d6c6;
   --color-olive: #6b6c5c;
   --color-olive-deep: #55564a;
   --color-ink: #34362b;
-  --color-rose: #b87f7b;
-  --color-rose-deep: #8f5555;
+  --color-sage-dark: #7f7d66;
+  --color-moss: #5a5c48;
 
   --font-display: "Cormorant Garamond", "Georgia", serif;
   --font-sans: "Figtree", system-ui, sans-serif;
@@ -36,12 +37,12 @@ section[id] {
 }
 
 ::selection {
-  background: var(--color-rose);
+  background: var(--color-sage-dark);
   color: var(--color-cream);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-rose-deep);
+  outline: 2px solid var(--color-moss);
   outline-offset: 3px;
   border-radius: 6px;
 }
