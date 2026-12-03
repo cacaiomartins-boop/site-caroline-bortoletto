@@ -44,9 +44,13 @@ export const heroText =
 export const pullQuote =
   "Você possui recursos internos e um grande potencial de crescimento, independentemente da angústia que esteja enfrentando hoje.";
 
+// Texto enviado pela Caroline em 03/12/2026 (o "Oi, eu sou a Caroline." já é o título da seção)
 export const aboutText = [
-  "Sou psicóloga e atendo adolescentes e adultos, online para todo o Brasil e presencialmente em Sorocaba.",
-  "Me coloco na relação terapêutica com toda a minha humanidade e autenticidade, para caminhar ao seu lado e facilitar o seu contato consigo mesmo, da forma mais livre e consciente possível.",
+  "Sou psicóloga e acompanho adolescentes e adultos em seus processos de autoconhecimento, desenvolvimento emocional e transformação pessoal. Atendo online, para todo o Brasil, e presencialmente em Sorocaba.",
+  "Acredito que cada pessoa carrega uma história única e que o processo terapêutico é um espaço de encontro, acolhimento e construção de novas possibilidades. Meu trabalho é pautado na abordagem Humanista-Existencial, que considera a singularidade de cada indivíduo, sua liberdade, suas escolhas e sua capacidade de construir novos caminhos.",
+  "Na relação terapêutica, busco estar presente de forma genuína, com escuta, sensibilidade e respeito ao tempo de cada pessoa. Caminhamos juntos na compreensão de suas experiências, na identificação de padrões e na construção de uma relação mais consciente e autêntica consigo mesma.",
+  "Também compreendo que o cuidado com a saúde emocional não acontece de forma isolada. Corpo, mente e estilo de vida estão profundamente conectados. Por isso, valorizo um olhar integrativo sobre a saúde, considerando aspectos como sono, alimentação, movimento e as escolhas cotidianas que participam da nossa qualidade de vida.",
+  "Mais do que buscar respostas prontas, meu propósito é oferecer um espaço onde você possa se reconhecer, ampliar sua consciência e encontrar maneiras mais livres e significativas de viver.",
 ];
 
 // "Juntos, vamos trabalhar para que você:"

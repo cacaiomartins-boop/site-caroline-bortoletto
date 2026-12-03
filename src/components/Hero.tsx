@@ -57,11 +57,10 @@ export default function Hero() {
         {/* foto em arco */}
         <div className="relative mx-auto w-full max-w-[26rem] lg:max-w-none">
           <div
-            className="relative mx-auto"
-            style={{ height: "clamp(19rem, 68svh, 40rem)", aspectRatio: "4 / 5", maxWidth: "100%" }}
+            className="relative mx-auto h-[clamp(15rem,54svh,40rem)] lg:h-[clamp(19rem,68svh,40rem)]"
+            style={{ aspectRatio: "4 / 5", maxWidth: "100%" }}
           >
             <div className="absolute -right-5 top-8 h-full w-full rounded-t-full rounded-b-[1.75rem] bg-sage-soft" />
-            <div className="drift absolute -left-6 bottom-14 z-10 h-24 w-24 rounded-full bg-sage/80 mix-blend-multiply" />
             <div className="arch-in absolute inset-0 overflow-hidden rounded-t-full rounded-b-[1.75rem] bg-mist">
               <img
                 src="/img/caroline.webp"

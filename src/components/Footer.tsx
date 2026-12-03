@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-cream pb-10 pt-14">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-center">
-          <a href="#topo" className="flex items-center gap-4">
+          <a href="#topo" className="flex items-center gap-6 sm:gap-7">
             <img src="/img/arvore.png" alt="" className="h-14 w-auto" />
             <span className="leading-tight">
               <span className="block font-display text-3xl font-medium">{clinic.name}</span>
