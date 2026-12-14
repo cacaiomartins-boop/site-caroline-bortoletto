@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Footer from "./components/Footer";
@@ -6,6 +6,9 @@ import Intro from "./components/Intro";
 import { About, Approach, Care, Contact, Faq, Journey, Reviews, Steps, Themes, Tools } from "./components/Sections";
 
 export default function App() {
+  // O HTML pré-renderizado fica oculto (classe .pre) até o React assumir
+  useLayoutEffect(() => document.documentElement.classList.remove("pre"), []);
+
   // "Aparecer ao rolar": marca cada .reveal quando entra na tela
   useEffect(() => {
     const els = Array.from(document.querySelectorAll<HTMLElement>(".reveal"));

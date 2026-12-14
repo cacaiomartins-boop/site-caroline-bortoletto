@@ -22,8 +22,8 @@ export const clinic = {
   // PENDENTE: a Caroline vai enviar o endereço. Enquanto estiver vazio,
   // o site mostra "endereço enviado ao agendar".
   address: "",
-  // Site publicado (preencher quando o domínio existir; usado no SEO)
-  siteUrl: "",
+  // Endereço oficial do site (usado nos dados estruturados)
+  siteUrl: "https://www.carolinebortoletto.com.br",
 };
 
 export const waLink = (msg: string = clinic.whatsappMessage) =>

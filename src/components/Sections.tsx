@@ -28,7 +28,7 @@ export function Approach() {
       <Sprig color="var(--color-mist)" className="pointer-events-none absolute -right-8 top-10 hidden h-[22rem] w-auto opacity-[0.12] md:block" />
       <div className={`${wrap} relative`}>
         <div className="reveal">
-          <Eyebrow light>A abordagem</Eyebrow>
+          <Eyebrow light as="h2">A abordagem</Eyebrow>
         </div>
         <WordReveal
           text={pullQuote}
@@ -182,13 +182,18 @@ export function About() {
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-mist">
             <img
               src="/img/caroline-2.webp"
-              alt={`${clinic.name}, psicóloga`}
+              width={640}
+              height={640}
+              alt={`Retrato da psicóloga ${clinic.name}`}
               className="h-full w-full object-cover object-[42%_20%]"
               loading="lazy"
             />
           </div>
           <img
-            src="/img/arvore.png"
+            src="/img/arvore.webp"
+            width={305}
+            height={310}
+            loading="lazy"
             alt=""
             className="drift absolute -right-4 -top-6 h-20 w-auto rounded-full bg-cream p-3 shadow-[0_12px_30px_-14px_rgba(52,54,43,0.45)] sm:-right-8"
           />
@@ -266,6 +271,8 @@ export function Care() {
             <div className="relative h-56 sm:h-64">
               <img
                 src="/img/clinica.webp"
+                width={716}
+                height={451}
                 alt={`Sala de atendimento da ${clinic.place}`}
                 className="h-full w-full object-cover"
                 loading="lazy"
@@ -315,7 +322,7 @@ export function Steps() {
         </div>
 
         <ol className="relative mt-16 grid gap-10 md:grid-cols-3 md:gap-8">
-          <span className="pointer-events-none absolute left-[16%] right-[16%] top-7 hidden h-px bg-olive/25 md:block" />
+          <li aria-hidden="true" className="pointer-events-none absolute left-[16%] right-[16%] top-7 hidden h-px bg-olive/25 md:block" />
           {steps.map((s, i) => (
             <li key={s.title} className="reveal relative text-center" style={stag(i, 120)}>
               <span className="relative z-10 mx-auto grid h-14 w-14 place-items-center rounded-full border border-olive/30 bg-cream font-display text-2xl italic text-moss">
@@ -413,7 +420,7 @@ export function Faq() {
           {faq.map((f, i) => (
             <details key={f.q} className="reveal group border-b border-olive/20" style={stag(0)} name="faq" {...(i === 0 ? { open: true } : {})}>
               <summary className="flex items-center justify-between gap-6 py-6 text-left">
-                <span className="font-display text-[1.45rem] font-medium leading-snug sm:text-[1.6rem]">{f.q}</span>
+                <h3 className="font-display text-[1.45rem] font-medium leading-snug sm:text-[1.6rem]">{f.q}</h3>
                 <span className="plus grid h-9 w-9 shrink-0 place-items-center rounded-full border border-olive/35 text-xl text-olive-deep">
                   +
                 </span>

@@ -61,16 +61,16 @@ export function WhatsButton({
   );
 }
 
-export function Eyebrow({ children, light }: { children: ReactNode; light?: boolean }) {
+export function Eyebrow({ children, light, as: Tag = "p" }: { children: ReactNode; light?: boolean; as?: "p" | "h2" }) {
   return (
-    <p
+    <Tag
       className={`flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.26em] ${
         light ? "text-mist" : "text-moss"
       }`}
     >
       <span className={`h-px w-8 ${light ? "bg-mist/60" : "bg-sage-dark"}`} />
       {children}
-    </p>
+    </Tag>
   );
 }
 

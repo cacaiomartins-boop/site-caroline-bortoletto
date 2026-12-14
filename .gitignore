@@ -3,3 +3,5 @@ dist
 .vercel
 _referencias
 *.tsbuildinfo
+cartao
+dist-ssr

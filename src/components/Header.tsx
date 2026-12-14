@@ -20,8 +20,8 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
-        <a href="#topo" className="flex min-w-0 items-center gap-2.5 sm:gap-3" aria-label={`${clinic.name}, início`}>
-          <img src="/img/arvore.png" alt="" className="h-8 w-auto shrink-0 sm:h-9" />
+        <a href="#topo" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+          <img src="/img/arvore.webp" width={305} height={310} alt="" className="h-8 w-auto shrink-0 sm:h-9" />
           <span className="min-w-0 leading-tight">
             <span className="block whitespace-nowrap font-display text-[1.15rem] font-medium tracking-wide sm:text-[1.28rem]">
               {clinic.name}
@@ -62,7 +62,7 @@ export default function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Chamar no WhatsApp"
-            className="grid h-10 w-10 place-items-center rounded-full bg-olive-deep text-cream"
+            className="relative grid h-10 w-10 place-items-center rounded-full bg-olive-deep text-cream after:absolute after:-inset-0.5"
           >
             <WhatsIcon className="h-[1.15rem] w-[1.15rem]" />
           </a>
@@ -70,7 +70,7 @@ export default function Header() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Fechar menu" : "Abrir menu"}
             aria-expanded={open}
-            className="grid h-10 w-10 place-items-center rounded-full border border-olive/40"
+            className="relative grid h-10 w-10 place-items-center rounded-full border border-olive/40 after:absolute after:-inset-[3px]"
           >
             <span className="relative block h-3 w-5">
               <span
