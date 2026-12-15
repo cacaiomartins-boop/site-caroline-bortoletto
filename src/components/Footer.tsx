@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-center">
           <a href="#topo" className="flex items-center gap-6 sm:gap-7">
-            <img src="/img/arvore.webp" width={305} height={310} alt="" className="h-14 w-auto" />
+            <img src="/img/arvore.webp" width={331} height={340} alt="" className="h-14 w-auto" />
             <span className="leading-tight">
               <span className="block font-display text-3xl font-medium">{clinic.name}</span>
               <span className="block text-[0.7rem] uppercase tracking-[0.22em] text-olive">

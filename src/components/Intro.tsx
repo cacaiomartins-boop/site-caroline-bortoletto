@@ -27,7 +27,7 @@ export default function Intro() {
       aria-hidden="true"
     >
       <div className="flex flex-col items-center text-center">
-        <img src="/img/arvore.webp" width={305} height={310} alt="" className="intro-logo h-24 w-auto sm:h-28" />
+        <img src="/img/arvore.webp" width={331} height={340} alt="" className="intro-logo h-24 w-auto sm:h-28" />
         <p className="intro-name mt-6 font-display text-[2rem] font-medium tracking-wide sm:text-[2.4rem]">
           {clinic.name}
         </p>

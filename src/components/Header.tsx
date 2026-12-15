@@ -21,7 +21,7 @@ export default function Header() {
     >
       <div className="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
         <a href="#topo" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-          <img src="/img/arvore.webp" width={305} height={310} alt="" className="h-8 w-auto shrink-0 sm:h-9" />
+          <img src="/img/arvore.webp" width={331} height={340} alt="" className="h-8 w-auto shrink-0 sm:h-9" />
           <span className="min-w-0 leading-tight">
             <span className="block whitespace-nowrap font-display text-[1.15rem] font-medium tracking-wide sm:text-[1.28rem]">
               {clinic.name}

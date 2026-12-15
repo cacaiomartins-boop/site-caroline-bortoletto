@@ -76,7 +76,7 @@ export default function Hero() {
               className="rise absolute -bottom-4 right-1 z-20 flex items-center gap-3 rounded-2xl bg-cream/95 px-4 py-3 shadow-[0_14px_40px_-18px_rgba(52,54,43,0.45)] backdrop-blur sm:-right-6"
               style={{ ["--d" as string]: "900ms" }}
             >
-              <img src="/img/arvore.webp" width={305} height={310} alt="" className="h-9 w-auto" />
+              <img src="/img/arvore.webp" width={331} height={340} alt="" className="h-9 w-auto" />
               <span className="leading-tight">
                 <span className="block font-display text-lg font-medium">{clinic.name}</span>
                 <span className="block text-[0.68rem] uppercase tracking-[0.18em] text-olive">{clinic.crp}</span>

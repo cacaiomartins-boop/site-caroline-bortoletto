@@ -191,8 +191,8 @@ export function About() {
           </div>
           <img
             src="/img/arvore.webp"
-            width={305}
-            height={310}
+            width={331}
+            height={340}
             loading="lazy"
             alt=""
             className="drift absolute -right-4 -top-6 h-20 w-auto rounded-full bg-cream p-3 shadow-[0_12px_30px_-14px_rgba(52,54,43,0.45)] sm:-right-8"
